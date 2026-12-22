@@ -1,4 +1,6 @@
-# Interships
+# Electrical Engineering Interships
+# Computer Science Interships
+
 ## 1. NVIDIA 2027 Internships: Digital Circuit Design — NVIDIA  (fit 10/10)
 - **Location:** Santa Clara, CA
 - **Term:** 12-week full-time 2027 internship   |   **Paid**: $20-$71/hour
